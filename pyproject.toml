@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-ml-algorithmic-foundry"
+version = "1.0.0"
+description = "Definitive First-Principles Algorithmic Foundry for Artificial Intelligence, Machine Learning & Deep Learning"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Principal AI/ML Research Architect & Scientist" }
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "scikit-learn>=1.2.0",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=7.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = [
+    "01_supervised_learning/tests",
+    "02_unsupervised_learning/tests",
+    "03_deep_learning_foundations/tests",
+    "04_transformers_and_llms/tests",
+    "05_reinforcement_learning/tests",
+    "06_probabilistic_generative_models/tests",
+    "07_graph_neural_networks/tests",
+    "08_optimization_and_search/tests",
+    "09_causal_inference_and_discovery/tests",
+    "10_time_series_and_forecasting/tests",
+    "11_federated_and_privacy_preserving_ml/tests",
+    "12_computational_neuroscience_and_spiking_neural_networks/tests",
+    "13_data_engineering_and_feature_store/tests",
+    "14_evaluation_and_statistical_testing/tests",
+    "15_mlops_and_system_design/tests",
+    "16_data_science_case_studies_and_benchmarks/tests",
+]
+python_files = "test_*.py"
+pythonpath = [
+    "01_supervised_learning/src",
+    "02_unsupervised_learning/src",
+    "03_deep_learning_foundations/src",
+    "04_transformers_and_llms/src",
+    "05_reinforcement_learning/src",
+    "06_probabilistic_generative_models/src",
+    "07_graph_neural_networks/src",
+    "08_optimization_and_search/src",
+    "09_causal_inference_and_discovery/src",
+    "10_time_series_and_forecasting/src",
+    "11_federated_and_privacy_preserving_ml/src",
+    "12_computational_neuroscience_and_spiking_neural_networks/src",
+    "13_data_engineering_and_feature_store/src",
+    "14_evaluation_and_statistical_testing/src",
+    "15_mlops_and_system_design/src",
+    "16_data_science_case_studies_and_benchmarks/src",
+]
